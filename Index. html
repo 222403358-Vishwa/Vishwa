@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>vishweswaran  Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #d9f1d2;
+      color: #2b2525;
+    }
+    header {
+      background: linear-gradient(135deg, #d9eca2, #da344a);
+      color: rgb(235, 239, 243);
+      text-align: center;
+      padding: 3rem 1rem 5rem;
+      position: relative;
+    }
+    .profile-picture {
+  width: 120px;
